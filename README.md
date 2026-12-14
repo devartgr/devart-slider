@@ -1,11 +1,11 @@
-# DevArt Slider for Joomla
+# DevArt Slider
 
 Professional multi-source slider solution for Joomla 6, designed for news portals, magazines, publishers, municipalities, organizations, business websites, agencies, and high-traffic production environments.
 
 ![Joomla](https://img.shields.io/badge/Joomla-6.x-blue)
 ![PHP](https://img.shields.io/badge/PHP-8.3%2B-green)
-![Release](https://img.shields.io/badge/Version-2.0.3-orange)
-![License](https://img.shields.io/badge/License-GPLv3-red)
+![Release](https://img.shields.io/badge/Version-2.0.4-orange)
+![License](https://img.shields.io/badge/License-GPL--3.0--or--later-red)
 
 ---
 
@@ -588,7 +588,7 @@ The optional integrations are not required for Joomla Articles, Custom Slides, o
 
 1. Download the latest package:
 
-   `pkg_devartslider_v2.0.3.zip`
+   `pkg_devartslider_v2.0.4.zip`
 
 2. Open the Joomla administrator.
 
@@ -779,27 +779,27 @@ DevArt Slider is designed for:
 
 Latest release:
 
-`pkg_devartslider_v2.0.3.zip`
+`pkg_devartslider_v2.0.4.zip`
 
 GitHub releases:
 
-https://github.com/devartgr/joomla-devart-slider/releases
+https://github.com/devartgr/devart-slider/releases
 
 Direct download:
 
-https://github.com/devartgr/joomla-devart-slider/releases/download/v2.0.3/pkg_devartslider_v2.0.3.zip
+https://github.com/devartgr/devart-slider/releases/download/v2.0.4/pkg_devartslider_v2.0.4.zip
 
 SHA-256:
 
-`66153ba7c7eeda1264d3aa4ceb1c1a6308779471189e19378f22902c98e2527e`
+`4558a50af7022b64c2c04827d6bb87f0f1cf78be86a05ace382a539f356a4774`
 
 Update metadata:
 
-https://raw.githubusercontent.com/devartgr/joomla-devart-slider/main/update.xml
+https://raw.githubusercontent.com/devartgr/devart-slider/main/update.xml
 
 Changelog:
 
-https://raw.githubusercontent.com/devartgr/joomla-devart-slider/main/changelog.xml
+https://raw.githubusercontent.com/devartgr/devart-slider/main/changelog.xml
 
 ---
 
@@ -807,7 +807,7 @@ https://raw.githubusercontent.com/devartgr/joomla-devart-slider/main/changelog.x
 
 Project repository:
 
-https://github.com/devartgr/joomla-devart-slider
+https://github.com/devartgr/devart-slider
 
 Website:
 
@@ -841,3 +841,6 @@ See the included license file for complete licensing information.
 **Kostas Stathopoulos — DevArt**
 
 Website: https://devart.gr
+
+> DevArt is not affiliated with or endorsed by the Joomla! Project or Open Source Matters, Inc.
+> Joomla! is a registered trademark of Open Source Matters, Inc.

@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.0.4 — 2026-12-14
+
+- Relicensed first-party code to GNU GPL version 3 or later (`GPL-3.0-or-later`)
+- Ship the full GPL-3.0 license text in the repository, package ZIP, and every inner extension ZIP
+- GitHub repository renamed to `devart-slider`; package update server URL migrated with legacy URL consolidation
+- Administrator Dashboard: GitHub / JED / Demo hubs plus project support note
+- Bundled `pkg_devartsources` **1.0.3** (companion-only; never downgrades). Requires Joomla 6.0+ / PHP 8.3+. No DB schema changes.
+
 ## 2.0.3 - 2026-11-06
 
 Remove orphan **DevArt Sources Updates** site (private `update.xml` URL caused Joomla “Could not open update site”). Pin Sources companion **1.0.2** (no public updateservers; companion-only). Requires Joomla 6.0+ and PHP 8.3.0+. No database schema changes.
