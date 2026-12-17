@@ -4,7 +4,7 @@ Professional multi-source slider solution for Joomla 6, designed for news portal
 
 ![Joomla](https://img.shields.io/badge/Joomla-6.x-blue)
 ![PHP](https://img.shields.io/badge/PHP-8.3%2B-green)
-![Release](https://img.shields.io/badge/Version-2.0.4-orange)
+![Release](https://img.shields.io/badge/Version-2.0.5-orange)
 ![License](https://img.shields.io/badge/License-GPL--3.0--or--later-red)
 
 ---
@@ -32,9 +32,21 @@ Optional DevArt integrations are detected safely. DevArt Slider does not require
 
 ---
 
-## Version 2.0.3
+## Version 2.0.5
 
-DevArt Slider **2.0.3** is the current **public** release (upgrade from **2.0.2**).
+DevArt Slider **2.0.5** is the current **public** release (upgrade from **2.0.4**).
+
+### Highlights in 2.0.5
+
+- **Installer** — component `postflight` returns immediately on uninstall so list tables are not recreated after a data-drop uninstall (SL-01)
+- Sources companion remains **1.0.3** (companion-only; never downgrades)
+
+### Highlights in 2.0.4
+
+- First-party code licensed under GNU GPL version 3 or later (`GPL-3.0-or-later`)
+- GitHub repository renamed to `devart-slider`; package update server URL migrated with legacy URL consolidation
+- Administrator Dashboard: GitHub / JED / Demo hubs plus project support note
+- Bundled Sources companion **1.0.3**
 
 ### Highlights in 2.0.3
 
@@ -588,7 +600,7 @@ The optional integrations are not required for Joomla Articles, Custom Slides, o
 
 1. Download the latest package:
 
-   `pkg_devartslider_v2.0.4.zip`
+   `pkg_devartslider_v2.0.5.zip`
 
 2. Open the Joomla administrator.
 
@@ -624,14 +636,14 @@ Before updating a production website:
 - Verify all content sources used by the website
 - Clear frontend and CDN caches when necessary
 
-Version **2.0.3** is a safe update from **2.0.2** / **2.0.1** / **2.0.0** (and from **1.1.8** / earlier **1.0.x** / **1.1.x**). There was no public **1.2.0**.
+Version **2.0.5** is a safe update from **2.0.4** / **2.0.3** / **2.0.2** / **2.0.1** / **2.0.0** (and from **1.1.8** / earlier **1.0.x** / **1.1.x**). There was no public **1.2.0**.
 
 Typical update characteristics:
 
 - No database schema migration required from recent 1.0.x / 1.1.x / 2.0.x (Custom Lists tables are additive)
 - Existing slider identifiers and Selected Articles ordering remain compatible
 - Inline Custom Slides remain supported
-- Bundled `pkg_devartsources` **1.0.2** is installed/upgraded automatically when missing or older (never downgrades)
+- Bundled `pkg_devartsources` **1.0.3** is installed/upgraded automatically when missing or older (never downgrades)
 - From **2.0.1**, shared sources are plugin-only (installer forces `source_engine=plugin`); host-local Custom Lists / Custom Slides stay in-product
 - No official update-server downgrade from 2.0.x — keep prior ZIPs for manual rollback only
 - Packages from **1.1.4** through **2.0.0** allow safe same-line downgrades between themselves
@@ -642,7 +654,15 @@ Historical ZIPs that still use the old `InstallerScript` sequence check cannot i
 
 ## Version History Highlights
 
-### 2.0.3 (current public release)
+### 2.0.5 (current public release)
+
+- Installer postflight skips uninstall so list tables are not recreated after data-drop uninstall (SL-01)
+
+### 2.0.4
+
+- GPL-3.0-or-later; GitHub rename / update-server migration; Dashboard hubs; Sources 1.0.3
+
+### 2.0.3
 
 - Sources companion 1.0.2; remove orphan DevArt Sources Updates site (companion-only)
 
@@ -779,7 +799,7 @@ DevArt Slider is designed for:
 
 Latest release:
 
-`pkg_devartslider_v2.0.4.zip`
+`pkg_devartslider_v2.0.5.zip`
 
 GitHub releases:
 
@@ -787,11 +807,11 @@ https://github.com/devartgr/devart-slider/releases
 
 Direct download:
 
-https://github.com/devartgr/devart-slider/releases/download/v2.0.4/pkg_devartslider_v2.0.4.zip
+https://github.com/devartgr/devart-slider/releases/download/v2.0.5/pkg_devartslider_v2.0.5.zip
 
 SHA-256:
 
-`4558a50af7022b64c2c04827d6bb87f0f1cf78be86a05ace382a539f356a4774`
+`249f2d8b9bbcb49882516ab85e111cf170156f414dc4d6597fc58dc5f95e8832`
 
 Update metadata:
 

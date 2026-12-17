@@ -3,6 +3,22 @@
     <changelog>
         <element>pkg_devartslider</element>
         <type>package</type>
+        <version>2.0.5</version>
+        <fix>
+            <item>Component installer postflight skips work on uninstall so list tables are not recreated after a data-drop uninstall (SL-01)</item>
+        </fix>
+        <note>
+            <item>Requires Joomla 6.0+ and PHP 8.3+</item>
+            <item>Install or update using the full pkg_devartslider package only</item>
+            <item>Bundled pkg_devartsources 1.0.3 (companion-only; never downgrades)</item>
+            <item>No database schema changes</item>
+        </note>
+    </changelog>
+
+
+    <changelog>
+        <element>pkg_devartslider</element>
+        <type>package</type>
         <version>2.0.4</version>
         <change>
             <item>First-party code licensed under GNU GPL version 3 or later (GPL-3.0-or-later)</item>

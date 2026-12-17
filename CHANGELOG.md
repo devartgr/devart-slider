@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.0.5 — 2026-12-17
+
+- Fix: component installer `postflight` returns immediately on uninstall so list tables are not recreated after a data-drop uninstall (SL-01). Requires Joomla 6.0+ / PHP 8.3+. No database schema changes. Bundled `pkg_devartsources` remains **1.0.3**.
+
 ## 2.0.4 — 2026-12-14
 
 - Relicensed first-party code to GNU GPL version 3 or later (`GPL-3.0-or-later`)
